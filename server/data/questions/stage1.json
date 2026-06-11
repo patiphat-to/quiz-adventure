@@ -1,0 +1,186 @@
+{
+  "stage_id": 1,
+  "theme": "fishing",
+  "questions": [
+    {
+      "id": "s1_001",
+      "difficulty": "hard",
+      "fish_type": "big",
+      "points": 30,
+      "question": "for loop ใน Python ที่วนซ้ำ 5 ครั้ง เขียนอย่างไร?",
+      "choices": ["for i in range(5):", "for i = 0; i < 5; i++:", "loop 5 times:", "repeat(5):"],
+      "correct_index": 0
+    },
+    {
+      "id": "s1_002",
+      "difficulty": "hard",
+      "fish_type": "big",
+      "points": 30,
+      "question": "List ใน Python คืออะไร?",
+      "choices": ["ตัวเลขเดียว", "ชุดข้อมูลหลายค่า", "ฟังก์ชัน", "เงื่อนไข"],
+      "correct_index": 1
+    },
+    {
+      "id": "s1_003",
+      "difficulty": "hard",
+      "fish_type": "big",
+      "points": 30,
+      "question": "ฟังก์ชันใน Python ใช้คำสั่งใดในการประกาศ?",
+      "choices": ["function", "def", "func", "method"],
+      "correct_index": 1
+    },
+    {
+      "id": "s1_004",
+      "difficulty": "hard",
+      "fish_type": "big",
+      "points": 30,
+      "question": "เครื่องหมาย % ใน Python ใช้สำหรับอะไร?",
+      "choices": ["หารเอาเศษ", "คูณ", "ยกกำลัง", "เปรียบเทียบ"],
+      "correct_index": 0
+    },
+    {
+      "id": "s1_005",
+      "difficulty": "hard",
+      "fish_type": "big",
+      "points": 30,
+      "question": "if-else ใน Python ใช้เพื่ออะไร?",
+      "choices": ["วนซ้ำ", "เก็บข้อมูล", "ตรวจสอบเงื่อนไข", "แสดงผล"],
+      "correct_index": 2
+    },
+    {
+      "id": "s1_006",
+      "difficulty": "hard",
+      "fish_type": "big",
+      "points": 30,
+      "question": "Dictionary ใน Python เก็บข้อมูลในรูปแบบใด?",
+      "choices": ["key-value pair", "ลำดับตัวเลข", "ข้อความเดียว", "ฟังก์ชัน"],
+      "correct_index": 0
+    },
+    {
+      "id": "s1_007",
+      "difficulty": "hard",
+      "fish_type": "big",
+      "points": 30,
+      "question": "while loop จะหยุดทำงานเมื่อใด?",
+      "choices": ["เมื่อเงื่อนไขเป็นจริงเสมอ", "เมื่อเงื่อนไขเป็นเท็จ", "หลังจาก 1 รอบ", "ไม่หยุดเลย"],
+      "correct_index": 1
+    },
+    {
+      "id": "s1_008",
+      "difficulty": "hard",
+      "fish_type": "big",
+      "points": 30,
+      "question": "len() ใช้สำหรับทำอะไร?",
+      "choices": ["หาความยาวของข้อมูล", "แปลงชนิดข้อมูล", "เรียงลำดับ", "ลบข้อมูล"],
+      "correct_index": 0
+    },
+    {
+      "id": "s1_009",
+      "difficulty": "medium",
+      "fish_type": "med",
+      "points": 15,
+      "question": "print() ทำหน้าที่อะไร?",
+      "choices": ["รับค่า", "แสดงผล", "บวกเลข", "ลบข้อมูล"],
+      "correct_index": 1
+    },
+    {
+      "id": "s1_010",
+      "difficulty": "medium",
+      "fish_type": "med",
+      "points": 15,
+      "question": "ตัวแปรคืออะไร?",
+      "choices": ["คำสั่ง", "ที่เก็บข้อมูล", "ลูป", "เครื่องหมาย"],
+      "correct_index": 1
+    },
+    {
+      "id": "s1_011",
+      "difficulty": "medium",
+      "fish_type": "med",
+      "points": 15,
+      "question": "ชนิดข้อมูล int ใช้เก็บข้อมูลแบบใด?",
+      "choices": ["ข้อความ", "เลขจำนวนเต็ม", "เลขทศนิยม", "ค่าจริง/เท็จ"],
+      "correct_index": 1
+    },
+    {
+      "id": "s1_012",
+      "difficulty": "medium",
+      "fish_type": "med",
+      "points": 15,
+      "question": "เครื่องหมาย == ใน Python ใช้เพื่ออะไร?",
+      "choices": ["กำหนดค่า", "เปรียบเทียบความเท่ากัน", "บวกค่า", "คอมเมนต์"],
+      "correct_index": 1
+    },
+    {
+      "id": "s1_013",
+      "difficulty": "medium",
+      "fish_type": "med",
+      "points": 15,
+      "question": "input() ใช้สำหรับอะไร?",
+      "choices": ["แสดงผล", "รับค่าจากผู้ใช้", "วนซ้ำ", "ลบตัวแปร"],
+      "correct_index": 1
+    },
+    {
+      "id": "s1_014",
+      "difficulty": "medium",
+      "fish_type": "med",
+      "points": 15,
+      "question": "ชนิดข้อมูล bool มีค่าได้กี่แบบ?",
+      "choices": ["1", "2", "3", "4"],
+      "correct_index": 1
+    },
+    {
+      "id": "s1_015",
+      "difficulty": "medium",
+      "fish_type": "med",
+      "points": 15,
+      "question": "comment ใน Python เริ่มต้นด้วยสัญลักษณ์ใด?",
+      "choices": ["//", "#", "<!--", "/*"],
+      "correct_index": 1
+    },
+    {
+      "id": "s1_016",
+      "difficulty": "easy",
+      "fish_type": "small",
+      "points": 5,
+      "question": "Python เป็นภาษาโปรแกรมประเภทใด?",
+      "choices": ["ภาษาเครื่อง", "ภาษาระดับสูง", "ภาษาแอสเซมบลี", "ภาษาไทย"],
+      "correct_index": 1
+    },
+    {
+      "id": "s1_017",
+      "difficulty": "easy",
+      "fish_type": "small",
+      "points": 5,
+      "question": "ไฟล์ Python มีนามสกุลใด?",
+      "choices": [".py", ".txt", ".java", ".exe"],
+      "correct_index": 0
+    },
+    {
+      "id": "s1_018",
+      "difficulty": "easy",
+      "fish_type": "small",
+      "points": 5,
+      "question": "1 + 1 ใน Python ได้ผลลัพธ์เท่าใด?",
+      "choices": ["1", "2", "11", "0"],
+      "correct_index": 1
+    },
+    {
+      "id": "s1_019",
+      "difficulty": "easy",
+      "fish_type": "small",
+      "points": 5,
+      "question": "ข้อความใน Python ต้องอยู่ในเครื่องหมายใด?",
+      "choices": ["() หรือ []", "{} เท่านั้น", "\"\" หรือ '' ", "<> เท่านั้น"],
+      "correct_index": 2
+    },
+    {
+      "id": "s1_020",
+      "difficulty": "easy",
+      "fish_type": "small",
+      "points": 5,
+      "question": "การเขียนโปรแกรมคืออะไร?",
+      "choices": ["การวาดภาพ", "การสั่งให้คอมพิวเตอร์ทำงานตามคำสั่ง", "การเล่นเกม", "การพิมพ์เอกสาร"],
+      "correct_index": 1
+    }
+  ]
+}

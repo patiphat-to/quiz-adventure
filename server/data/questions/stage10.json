@@ -1,0 +1,266 @@
+{
+  "stage_id": 10,
+  "theme": "circuit",
+  "questions": [
+    {
+      "id": "s10_001",
+      "difficulty": "hard",
+      "points": 30,
+      "question": "เขียนโค้ด:\ntotal = 0\nfor i in range(1, 8 + 1):\n    total += i\nprint(total)\nผลลัพธ์ที่ได้คืออะไร? (ผลรวม 1 ถึง 8)",
+      "choices": [
+        "36",
+        "40",
+        "32",
+        "33"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "s10_002",
+      "difficulty": "hard",
+      "points": 30,
+      "question": "เขียนโค้ด:\nresult = 4 ** 3\nprint(result)\nผลลัพธ์ที่ได้คืออะไร?",
+      "choices": [
+        "74",
+        "54",
+        "64",
+        "72"
+      ],
+      "correct_index": 2
+    },
+    {
+      "id": "s10_003",
+      "difficulty": "hard",
+      "points": 30,
+      "question": "เขียนโค้ด:\nx = 16\ny = 3\nprint(x % y)\nผลลัพธ์ที่ได้คืออะไร? (เศษจากการหาร)",
+      "choices": [
+        "0",
+        "1",
+        "6",
+        "5"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "s10_004",
+      "difficulty": "hard",
+      "points": 30,
+      "question": "เขียนโค้ด:\nn = 6\nprint(n % 2 == 0)\nผลลัพธ์ที่ได้คืออะไร?",
+      "choices": [
+        "True",
+        "False",
+        "Error",
+        "None"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "s10_005",
+      "difficulty": "hard",
+      "points": 30,
+      "question": "เขียนโค้ด:\nresult = (9 + 8) * 2\nprint(result)\nผลลัพธ์ที่ได้คืออะไร?",
+      "choices": [
+        "34",
+        "31",
+        "32",
+        "38"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "s10_006",
+      "difficulty": "hard",
+      "points": 30,
+      "question": "เขียนโค้ด:\ntotal = 0\nfor i in range(1, 4 + 1):\n    total += i\nprint(total)\nผลลัพธ์ที่ได้คืออะไร? (ผลรวม 1 ถึง 4)",
+      "choices": [
+        "10",
+        "15",
+        "16",
+        "13"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "s10_007",
+      "difficulty": "hard",
+      "points": 30,
+      "question": "เขียนโค้ด:\nresult = 2 ** 2\nprint(result)\nผลลัพธ์ที่ได้คืออะไร?",
+      "choices": [
+        "2",
+        "4",
+        "13",
+        "9"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "s10_008",
+      "difficulty": "hard",
+      "points": 30,
+      "question": "เขียนโค้ด:\nx = 10\ny = 5\nprint(x % y)\nผลลัพธ์ที่ได้คืออะไร? (เศษจากการหาร)",
+      "choices": [
+        "1",
+        "0",
+        "4",
+        "3"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "s10_009",
+      "difficulty": "medium",
+      "points": 15,
+      "question": "เขียนโค้ด:\ntotal = 0\nfor i in range(3):\n    total += 5\nprint(total)\nผลลัพธ์ที่ได้คืออะไร?",
+      "choices": [
+        "16",
+        "12",
+        "15",
+        "13"
+      ],
+      "correct_index": 2
+    },
+    {
+      "id": "s10_010",
+      "difficulty": "medium",
+      "points": 15,
+      "question": "เขียนโค้ด:\nx = 7\ny = 9\nprint(x * y)\nผลลัพธ์ที่ได้คืออะไร?",
+      "choices": [
+        "63",
+        "57",
+        "68",
+        "60"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "s10_011",
+      "difficulty": "medium",
+      "points": 15,
+      "question": "เขียนโค้ด:\nx = 48\ny = 21\nprint(x - y)\nผลลัพธ์ที่ได้คืออะไร?",
+      "choices": [
+        "25",
+        "27",
+        "22",
+        "28"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "s10_012",
+      "difficulty": "medium",
+      "points": 15,
+      "question": "เขียนโค้ด:\nx = 21\ny = 7\nprint(x // y)\nผลลัพธ์ที่ได้คืออะไร?",
+      "choices": [
+        "3",
+        "8",
+        "4",
+        "1"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "s10_013",
+      "difficulty": "medium",
+      "points": 15,
+      "question": "เขียนโค้ด:\ntotal = 0\nfor i in range(6):\n    total += 1\nprint(total)\nผลลัพธ์ที่ได้คืออะไร?",
+      "choices": [
+        "10",
+        "9",
+        "3",
+        "6"
+      ],
+      "correct_index": 3
+    },
+    {
+      "id": "s10_014",
+      "difficulty": "medium",
+      "points": 15,
+      "question": "เขียนโค้ด:\nx = 2\ny = 11\nprint(x * y)\nผลลัพธ์ที่ได้คืออะไร?",
+      "choices": [
+        "22",
+        "28",
+        "21",
+        "23"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "s10_015",
+      "difficulty": "medium",
+      "points": 15,
+      "question": "เขียนโค้ด:\nx = 33\ny = 15\nprint(x - y)\nผลลัพธ์ที่ได้คืออะไร?",
+      "choices": [
+        "20",
+        "15",
+        "22",
+        "18"
+      ],
+      "correct_index": 3
+    },
+    {
+      "id": "s10_016",
+      "difficulty": "easy",
+      "points": 5,
+      "question": "9 x 7 เท่ากับเท่าไหร่?",
+      "choices": [
+        "66",
+        "63",
+        "61",
+        "68"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "s10_017",
+      "difficulty": "easy",
+      "points": 5,
+      "question": "9 + 15 เท่ากับเท่าไหร่?",
+      "choices": [
+        "21",
+        "24",
+        "27",
+        "26"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "s10_018",
+      "difficulty": "easy",
+      "points": 5,
+      "question": "24 - 7 เท่ากับเท่าไหร่?",
+      "choices": [
+        "18",
+        "15",
+        "19",
+        "17"
+      ],
+      "correct_index": 3
+    },
+    {
+      "id": "s10_019",
+      "difficulty": "easy",
+      "points": 5,
+      "question": "6 x 5 เท่ากับเท่าไหร่?",
+      "choices": [
+        "33",
+        "31",
+        "27",
+        "30"
+      ],
+      "correct_index": 3
+    },
+    {
+      "id": "s10_020",
+      "difficulty": "easy",
+      "points": 5,
+      "question": "16 + 17 เท่ากับเท่าไหร่?",
+      "choices": [
+        "31",
+        "34",
+        "33",
+        "35"
+      ],
+      "correct_index": 2
+    }
+  ]
+}
