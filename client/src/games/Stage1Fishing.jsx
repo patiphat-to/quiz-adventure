@@ -155,7 +155,7 @@ export default function Stage1Fishing({ stageId, subStageId, onComplete }) {
 
           if (isHidden && !isCaught) return null;
 
-          const wrapperClasses = [
+          const animationClasses = [
             'transition-opacity duration-500',
             isCaught ? 'animate-reel' : fish.type && FISH_CONFIG[fish.type].animation,
             isTarget ? 'cursor-pointer' : '',
@@ -167,14 +167,20 @@ export default function Stage1Fishing({ stageId, subStageId, onComplete }) {
             <g
               key={fish.id}
               transform={`translate(${fish.left * 4}, ${fish.top * 3})`}
-              className={wrapperClasses}
-              style={!isCaught ? { animationDelay: fish.delay } : undefined}
               onClick={() => handleFishClick(fish)}
             >
               {isTarget && (
                 <circle r="30" fill="rgba(255,255,255,0.25)" className="animate-ripple" />
               )}
-              <FishShape type={fish.type} flipped={fish.left > 50} />
+              {/* Animation classes set a CSS transform, which would override the
+                  SVG translate() above if applied to the same element, so they
+                  live on this nested <g> instead. */}
+              <g
+                className={animationClasses}
+                style={!isCaught ? { animationDelay: fish.delay } : undefined}
+              >
+                <FishShape type={fish.type} flipped={fish.left > 50} />
+              </g>
             </g>
           );
         })}
